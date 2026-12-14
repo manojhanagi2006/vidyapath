@@ -81,32 +81,17 @@ A sortable `score = matchedCount / totalCriteria` is computed strictly for order
 
 ---
 
-## Frontend commands
-Run these from the project root:
-
-```powershell
-npm.cmd install
-npm.cmd run dev
-```
-
-## Backend commands
-Run these from the `server` folder:
-
-```powershell
-cd server
-npm.cmd install
-npm.cmd run migrate
-npm.cmd run seed
-npm.cmd run dev
+## How to Run Locally
+```bash
+npm install
+npm run dev
 ```
 
 ### Run Tests, Lint & Production Build
-Run these from the project root:
-
-```powershell
-npm.cmd test
-npm.cmd run lint
-npm.cmd run build
+```bash
+npm test
+npm run lint
+npm run build
 ```
 
 The static frontend can be deployed to Vercel or Netlify, but the API and PostgreSQL database must also be deployed and configured. Set `VITE_API_URL` to the API's public HTTPS origin when frontend and backend use different domains; configure the backend `FRONTEND_ORIGIN` to the frontend origin.
