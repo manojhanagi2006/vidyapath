@@ -1,0 +1,156 @@
+import type { Language } from '../types';
+
+export const TRANSLATIONS: Record<Language, Record<string, string>> = {
+  en: {
+    brandName: 'VidyāPath',
+    tagline: 'Every opportunity that fits you, in one place.',
+    navMatches: 'Matches',
+    navProfile: 'My Profile',
+    navPlan: 'My Plan',
+    navTrust: 'How We Match',
+    heroBadge: 'India’s transparent student opportunity matcher',
+    heroTitle: 'Stop missing scholarships and exams hidden across 100+ portals.',
+    heroSubtitle:
+      'Build one private profile on your device. VidyāPath checks your eligibility against central, state, private, and CSR schemes, explains every rule, and sends you straight to the official portal.',
+    ctaFind: 'Find my opportunities',
+    ctaDemo: 'Try demo profile',
+    howItWorksTitle: 'How VidyāPath works',
+    howStep1Title: '1. Build one profile',
+    howStep1Desc:
+      'Enter your education, marks, state, and optional family details. Everything stays on your device.',
+    howStep2Title: '2. See transparent matches',
+    howStep2Desc:
+      'We show why each scheme may fit you, flag missing info, and highlight urgent deadlines.',
+    howStep3Title: '3. Apply on the official site',
+    howStep3Desc:
+      'Track required documents in My Plan, download calendar reminders, and apply directly on official portals.',
+    stat1: '100+ portals',
+    stat1Sub: 'Central, state, private & CSR schemes scattered across India',
+    stat2: '1 profile',
+    stat2Sub: 'Reusable across scholarships, exams & welfare schemes',
+    stat3: '100% private',
+    stat3Sub: 'Saved only in your browser — never sold or shared',
+    impactTitle: 'Why this matters',
+    impactDesc:
+      'Every year, lakhs of eligible students miss financial aid simply because rules are buried in PDFs across dozens of portals. VidyāPath turns confusing eligibility criteria into a clear, verifiable checklist.',
+    trustTitle: 'Built for trust, not hype',
+    trustBullet1: 'We never accept applications — Apply always opens the official website.',
+    trustBullet2: 'We say “You may be eligible” — the scheme provider makes the final decision.',
+    trustBullet3: 'Every opportunity shows its official URL and last-verified date.',
+    // Profile Wizard
+    profileTitle: 'Your Student Profile',
+    profileSubtitle:
+      'Autosaved locally on this device. Skip any field and finish later.',
+    step1: 'Education',
+    step2: 'Marks',
+    step3: 'Personal',
+    step4: 'Family',
+    completenessTitle: 'Profile completeness',
+    completenessHelp:
+      'Adding more fields narrows "Possible" matches into "Likely" matches.',
+    whyWeAsk: 'Why we ask this:',
+    optionalNote: 'Optional. Skipping means fewer matches, never wrong matches.',
+    privacyTitle: 'Your data stays on this device',
+    privacyDesc:
+      'VidyāPath stores your profile only in your browser (localStorage). Nothing is sent to a server or sold.',
+    exportJson: 'Export my profile (JSON)',
+    deleteData: 'Delete my data',
+    saveAndViewMatches: 'View my matches',
+    nextStep: 'Next step',
+    prevStep: 'Back',
+    // Dashboard
+    dashTitle: 'Your Opportunity Matches',
+    dashSearchPlaceholder: 'Search scholarships, exams, or providers...',
+    likelyMatch: 'Likely match',
+    possibleMatch: 'Possible match (add info to confirm)',
+    closingSoon: 'Closing soon',
+    notMatched: 'Not matched (Why not?)',
+    closedSection: 'Closed / Past deadline',
+    filterType: 'Type',
+    filterProvider: 'Provider',
+    filterDeadline: 'Deadline',
+    sortBy: 'Sort by',
+    saveBtn: 'Save',
+    savedBtn: 'Saved',
+    viewBtn: 'View details',
+    disclaimerBanner:
+      'Guidance only: You may be eligible. The organisation running each scheme makes the final decision. Always verify details on the official site.',
+  },
+  hi: {
+    brandName: 'विद्यापथ (VidyāPath)',
+    tagline: 'आपके लिए उपयुक्त हर अवसर, एक ही स्थान पर।',
+    navMatches: 'मेरे अवसर',
+    navProfile: 'मेरी प्रोफ़ाइल',
+    navPlan: 'मेरी योजना',
+    navTrust: 'हम कैसे मिलान करते हैं',
+    heroBadge: 'भारत का पारदर्शी छात्र अवसर मिलान मंच',
+    heroTitle: '100+ पोर्टल पर बिखरी छात्रवृत्ति और परीक्षाओं को अब न चूकें।',
+    heroSubtitle:
+      'अपने डिवाइस पर एक निजी प्रोफ़ाइल बनाएं। विद्यापथ केंद्र, राज्य, निजी और CSR योजनाओं से आपकी पात्रता जांचता है, हर नियम समझाता है और आपको सीधे आधिकारिक वेबसाइट पर भेजता है।',
+    ctaFind: 'मेरे अवसर खोजें',
+    ctaDemo: 'डेमो प्रोफ़ाइल आज़माएँ',
+    howItWorksTitle: 'विद्यापथ कैसे काम करता है',
+    howStep1Title: '1. एक प्रोफ़ाइल बनाएं',
+    howStep1Desc:
+      'अपनी शिक्षा, अंक, राज्य और वैकल्पिक पारिवारिक विवरण दर्ज करें। सब कुछ आपके डिवाइस पर सुरक्षित रहता है।',
+    howStep2Title: '2. पारदर्शी मिलान देखें',
+    howStep2Desc:
+      'हम दिखाते हैं कि कोई योजना क्यों मेल खाती है, कौन-सी जानकारी अधूरी है, और अंतिम तिथि कब है।',
+    howStep3Title: '3. आधिकारिक वेबसाइट पर आवेदन करें',
+    howStep3Desc:
+      'जरूरी दस्तावेज़ों को ट्रैक करें, कैलेंडर रिमाइंडर डाउनलोड करें और सीधे आधिकारिक पोर्टल पर आवेदन करें।',
+    stat1: '100+ पोर्टल',
+    stat1Sub: 'केंद्र, राज्य, निजी और CSR योजनाएं एक जगह',
+    stat2: '1 प्रोफ़ाइल',
+    stat2Sub: 'छात्रवृत्ति, परीक्षा और सरकारी योजनाओं के लिए',
+    stat3: '100% निजी',
+    stat3Sub: 'डेटा केवल आपके ब्राउज़र में — कभी बेचा नहीं जाता',
+    impactTitle: 'यह क्यों ज़रूरी है',
+    impactDesc:
+      'हर साल लाखों योग्य छात्र आर्थिक सहायता से चूक जाते हैं क्योंकि नियम कई वेबसाइटों और PDF में बिखरे होते हैं। विद्यापथ उन्हें सरल चेकलिस्ट में बदलता है।',
+    trustTitle: 'भरोसे के लिए निर्मित',
+    trustBullet1: 'हम आवेदन स्वीकार नहीं करते — "Apply" हमेशा आधिकारिक वेबसाइट खोलता है।',
+    trustBullet2: 'हम कहते हैं "आप पात्र हो सकते हैं" — अंतिम निर्णय संबंधित संस्था का होता है।',
+    trustBullet3: 'हर अवसर के साथ आधिकारिक लिंक और अंतिम सत्यापन तिथि दिखाई जाती है।',
+    profileTitle: 'आपकी छात्र प्रोफ़ाइल',
+    profileSubtitle:
+      'आपके डिवाइस पर स्वतः सहेजा गया। किसी भी फ़ील्ड को छोड़कर बाद में पूरा कर सकते हैं।',
+    step1: 'शिक्षा',
+    step2: 'अंक',
+    step3: 'व्यक्तिगत',
+    step4: 'परिवार',
+    completenessTitle: 'प्रोफ़ाइल पूर्णता',
+    completenessHelp:
+      'अधिक जानकारी जोड़ने से "संभावित" मिलान "मजबूत मिलान" में बदलते हैं।',
+    whyWeAsk: 'हम यह क्यों पूछते हैं:',
+    optionalNote: 'वैकल्पिक। इसे छोड़ने से कम मिलान दिखेंगे, गलत मिलान कभी नहीं।',
+    privacyTitle: 'आपका डेटा इसी डिवाइस पर रहता है',
+    privacyDesc:
+      'विद्यापथ आपकी प्रोफ़ाइल केवल आपके ब्राउज़र (localStorage) में सहेजता है। कुछ भी सर्वर पर नहीं भेजा जाता।',
+    exportJson: 'प्रोफ़ाइल डाउनलोड करें (JSON)',
+    deleteData: 'मेरा डेटा हटाएँ',
+    saveAndViewMatches: 'मेरे मिलान देखें',
+    nextStep: 'अगला चरण',
+    prevStep: 'पीछे',
+    dashTitle: 'आपके लिए उपयुक्त अवसर',
+    dashSearchPlaceholder: 'छात्रवृत्ति, परीक्षा या संस्था खोजें...',
+    likelyMatch: 'संभावित मजबूत मिलान',
+    possibleMatch: 'आंशिक मिलान (पुष्टि के लिए जानकारी जोड़ें)',
+    closingSoon: 'जल्द समाप्त होने वाले',
+    notMatched: 'मेल नहीं खाते (क्यों नहीं?)',
+    closedSection: 'समाप्त / अंतिम तिथि बीत चुकी',
+    filterType: 'प्रकार',
+    filterProvider: 'प्रदाता',
+    filterDeadline: 'अंतिम तिथि',
+    sortBy: 'क्रमबद्ध करें',
+    saveBtn: 'सहेजें',
+    savedBtn: 'सहेजा गया',
+    viewBtn: 'विवरण देखें',
+    disclaimerBanner:
+      'केवल मार्गदर्शन: आप पात्र हो सकते हैं। अंतिम निर्णय संबंधित संस्था द्वारा किया जाता है। आवेदन से पहले आधिकारिक वेबसाइट पर विवरण अवश्य जांचें।',
+  },
+};
+
+export function useT(lang: Language) {
+  return (key: string): string => TRANSLATIONS[lang][key] ?? TRANSLATIONS.en[key] ?? key;
+}
